@@ -1,0 +1,24 @@
+{
+  "name": "arcade-blitz",
+  "version": "1.0.0",
+  "description": "A 7-on-7, over-the-top, retro arcade football game.",
+  "type": "module",
+  "scripts": {
+    "dev": "npx vite",
+    "build": "npx vite build",
+    "preview": "npx vite preview",
+    "test": "npx vitest"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "three": "^0.160.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.160.0",
+    "jsdom": "^26.1.0",
+    "typescript": "^5.3.3",
+    "vite": "^5.0.12",
+    "vitest": "^3.2.4"
+  }
+}
